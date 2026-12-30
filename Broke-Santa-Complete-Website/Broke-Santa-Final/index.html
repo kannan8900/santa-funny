@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101713">
+  <title>Broke Santa Inc. — Fired, Flat Broke & Festively Desperate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+
+  <nav class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">BS</span><span>BROKE<span class="brand-red">SANTA</span><small>INDEPENDENT SINCE TODAY</small></span></a>
+    <div class="nav-links">
+      <a href="#story">THE SITUATION</a>
+      <a href="#sidehustles">SIDE HUSTLES</a>
+      <a href="#survival">SURVIVAL MODE</a>
+    </div>
+    <button class="sound-toggle" id="soundToggle" aria-pressed="false">SOUND: OFF</button>
+  </nav>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="breaking"><span class="live-dot"></span> NORTH POLE • BREAKING NEWS</div>
+        <p class="eyebrow">OFFICIALLY UNEMPLOYED. UNOFFICIALLY ICONIC.</p>
+        <h1>SANTA GOT<br><span>FIRED.</span><br>NOW WHAT?</h1>
+        <p class="hero-desc">The sleigh is repossessed. The elves have unionised. The bank account is looking like a phone number with the first 10 digits missing.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#survival">HELP THIS MAN <span>↗</span></a>
+          <button class="btn btn-ghost" id="hearStory">▶ HEAR HIS SIDE</button>
+        </div>
+        <div class="ticker-note"><span>NOTICE</span> Santa Inc. is not liable for emotional damage, unpaid reindeer wages or cookie theft.</div>
+      </div>
+      <div class="hero-art">
+        <div class="stamp">EMPLOYEE<br>OF THE<br>MONTH?<br><b>NOT ANYMORE</b></div>
+        <div class="hero-snow snow-a">✳</div><div class="hero-snow snow-b">✳</div>
+        <div class="hero-santa hero-santa-photo" id="heroSanta" role="button" tabindex="0" aria-label="Click Santa for a reaction">
+          <img src="images/broke-santa.png" alt="Broke Santa sitting in the snow, laughing and holding a Broke Santa sign" class="broke-santa-photo">
+          <span class="photo-hotspot-label">CLICK THE FORMER CEO</span>
+        </div>
+        <div class="character-controls" aria-label="Interact with Santa">
+          <span>POKE THE FORMER CEO</span>
+          <button type="button" data-part="hat">HAT</button>
+          <button type="button" data-part="face">FACE</button>
+          <button type="button" data-part="belly">BELLY</button>
+          <button type="button" data-part="pocket">POCKET</button>
+        </div>
+        <div class="speech-bubble" id="speechBubble">I used to deliver presents.<br>Now I need a present. 😭</div>
+        <div class="hero-caption">FIG. 01 — A MAN BETWEEN JOBS.</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><small>CURRENT BALANCE</small><strong id="balanceStat">₹0</strong></div>
+      <div><small>EMPLOYMENT STATUS</small><strong class="red-text">COOKED</strong></div>
+      <div><small>REINDEER ON PAYROLL</small><strong id="reindeerStat">0 / 8</strong></div>
+      <div><small>CHRISTMAS SPIRIT</small><strong id="spiritStat">12%</strong></div>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="section-kicker">01 / THE CORPORATE DOWNFALL</div>
+      <div class="section-heading"><h2>FROM CEO TO<br><em>OH NO.</em></h2><p>One email. Zero warning. A lifetime of cookies, gone.</p></div>
+      <div class="story-grid">
+        <article class="firing-card">
+          <div class="email-top"><span>✉</span> HR@SANTAINC.NP <b>URGENT</b></div>
+          <div class="email-body"><p>Dear Nicholas,</p><p>After reviewing Q4 gift-delivery metrics, we regret to inform you that your position has been <b>optimised out of existence.</b></p><p>Please return your sleigh, access card, and all 8 reindeer by end of yesterday.</p><p>Warm regards,<br><b>Management (The Grinch)</b></p></div>
+          <div class="email-footer">ATTACHMENT: <span>termination_final_FINAL_v7.pdf</span></div>
+          <div class="red-stamp">FIRED!</div>
+        </article>
+        <div class="timeline">
+          <div class="timeline-item"><b>08:00 AM</b><span>Santa opens his email.</span></div>
+          <div class="timeline-item"><b>08:01 AM</b><span>Santa becomes a freelancer.</span></div>
+          <div class="timeline-item"><b>08:04 AM</b><span>Sleigh gets towed. Reindeer leave the group chat.</span></div>
+          <div class="timeline-item"><b>08:07 AM</b><span>Santa Googles: “how to make money fast without moving.”</span></div>
+          <button class="text-btn" id="dramaBtn">REPLAY THE DRAMA ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sidehustles section-wrap" id="sidehustles">
+      <div class="section-kicker">02 / THE GRIND NEVER STOPS</div>
+      <div class="section-heading"><h2>NEW YEAR.<br><em>NEW SIDE HUSTLE.</em></h2><p>Pick a job. Watch Santa's dignity leave his body.</p></div>
+      <div class="job-grid">
+        <button class="job-card" data-job="delivery"><span class="job-icon">🛵</span><small>GIG WORK / 01</small><b>REINDEER-LESS<br>DELIVERY BOY</b><span class="job-pay">Earn ₹25–₹60</span><i>SELECT JOB ↗</i></button>
+        <button class="job-card" data-job="security"><span class="job-icon">🕶️</span><small>NIGHT SHIFT / 02</small><b>MALL<br>SECURITY GUARD</b><span class="job-pay">Earn ₹20–₹45</span><i>SELECT JOB ↗</i></button>
+        <button class="job-card" data-job="influencer"><span class="job-icon">📱</span><small>CONTENT / 03</small><b>CHRISTMAS<br>INFLUENCER</b><span class="job-pay">Earn ₹5–₹80</span><i>SELECT JOB ↗</i></button>
+        <button class="job-card" data-job="intern"><span class="job-icon">💻</span><small>CORPORATE / 04</small><b>UNPAID<br>INTERN</b><span class="job-pay">Earn “EXPOSURE”</span><i>SELECT JOB ↗</i></button>
+      </div>
+      <div class="job-result" id="jobResult" aria-live="polite"><span class="result-icon">👆</span><p>Santa is refreshing Naukri.com for the 47th time. Select a job to begin.</p></div>
+    </section>
+
+    <section class="survival section-wrap" id="survival">
+      <div class="section-kicker">03 / EMERGENCY FUNDRAISER</div>
+      <div class="survival-panel">
+        <div class="survival-copy"><p class="eyebrow">PLEASE. HE HAS REINDEER TO FEED.</p><h2>KEEP THE<br><em>CLAUS</em><br>ALIVE.</h2><p>Every click helps Santa rebuild his suspiciously expensive Christmas empire. This is a fictional game — no real payments are collected.</p><div class="fund-meter"><div><span>REINDEER RECOVERY FUND</span><b id="fundLabel">₹0 / ₹500</b></div><div class="meter-track"><i id="fundFill"></i></div></div><button class="btn btn-red" id="donateBtn">DONATE ₹10 (GAME MONEY) +</button><p class="tiny-note">*Your wallet is safe. Santa's dignity isn't.</p></div>
+        <div class="survival-visual"><div class="noodle-steam">〰　〰</div><div class="noodle-bowl">🍜</div><div class="broke-santa-mini">🎅🏻</div><div class="survival-quote" id="survivalQuote">“Day 1 without a salary. I have started eating the gift wrappers.”</div></div>
+      </div>
+    </section>
+
+    <section class="mini-games section-wrap">
+      <div class="section-kicker">04 / EMPLOYEE ENGAGEMENT (HE HAS NONE)</div>
+      <div class="section-heading"><h2>HELP HIM<br><em>SURVIVE.</em></h2><p>Two tiny games. One extremely desperate Santa.</p></div>
+      <div class="games-grid">
+        <article class="game-card">
+          <div class="game-top"><span>GAME 01</span><span>COOKIE CRISIS</span></div><h3>Catch the cookies.</h3><p>Click the cookie before it hits the floor. Santa has not eaten since the annual review.</p>
+          <div class="cookie-arena" id="cookieArena"><div class="cookie-instructions" id="cookieInstructions">PRESS START. SAVE THE COOKIE.</div></div>
+          <div class="game-controls"><b>SCORE: <span id="cookieScore">0</span></b><button class="small-btn" id="startCookie">START GAME</button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-top"><span>GAME 02</span><span>HR NIGHTMARE</span></div><h3>Escape the meeting.</h3><p>Click “DECLINE” before HR schedules another performance improvement plan.</p>
+          <div class="meeting-screen"><div class="meeting-head">📅 QUICK SYNC — 2 HOURS</div><div class="meeting-person">🧑‍💼<span>THE GRINCH<br><small>Regional Manager</small></span></div><p>“Let's circle back on your festive deliverables.”</p><div class="meeting-actions"><button id="acceptMeeting">ACCEPT 😐</button><button id="declineMeeting">DECLINE 🏃</button></div><div id="meetingResult" class="meeting-result">Your calendar is in danger.</div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="roast-section section-wrap">
+      <div class="roast-box"><div class="roast-santa">🎅</div><div><div class="section-kicker">05 / OPEN MIC NIGHT</div><h2>ROAST THE<br><em>FORMER BOSS.</em></h2><p>Santa has held this in for centuries.</p><div class="roast-line" id="roastLine">“The Grinch said we were a family. Then he removed me from the family plan.”</div><button class="btn btn-light" id="roastBtn">ANOTHER ROAST ↻</button></div></div>
+    </section>
+
+    <section class="final-cta section-wrap">
+      <p class="eyebrow">THE NORTH POLE IS UNDER NEW MANAGEMENT (HIMSELF)</p>
+      <h2>FIRED BY THE MAN.<br><span>HIRED BY THE MEMES.</span></h2>
+      <p>Santa's comeback starts with one click. Probably.</p>
+      <button class="btn btn-red" id="finalButton">GIVE SANTA A PEP TALK ↗</button>
+      <div id="finalMessage" class="final-message"></div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 BROKE SANTA INDEPENDENT ENTERPRISES</span><span>NO ELVES WERE PAID IN THE MAKING OF THIS WEBSITE.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
